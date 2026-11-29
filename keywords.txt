@@ -255,6 +255,7 @@ LIPO_BATTERY_CAPACITY	LITERAL1
 #######################################
 
 SteamiDaplinkBridge	KEYWORD1
+SteamiDaplinkVersion	KEYWORD1
 
 #######################################
 # Public methods
@@ -263,6 +264,8 @@ SteamiDaplinkBridge	KEYWORD1
 begin	KEYWORD2
 deviceId	KEYWORD2
 busy	KEYWORD2
+firmwareVersion	KEYWORD2
+firmwareReleaseName	KEYWORD2
 clearConfig	KEYWORD2
 writeConfig	KEYWORD2
 readConfig	KEYWORD2
@@ -280,6 +283,9 @@ readResponse	KEYWORD2
 DAPLINK_BRIDGE_DEFAULT_ADDR	LITERAL1
 DAPLINK_BRIDGE_CONFIG_SIZE	LITERAL1
 DAPLINK_BRIDGE_MAX_WRITE_CHUNK	LITERAL1
+DAPLINK_BRIDGE_CMD_GET_VERSION	LITERAL1
+DAPLINK_BRIDGE_STATUS_VERSION	LITERAL1
+DAPLINK_BRIDGE_VERSION_LEN	LITERAL1
 #######################################
 # Syntax Coloring Map for SteamiDaplinkFlash
 #######################################
