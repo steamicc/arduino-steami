@@ -32,6 +32,7 @@
 #include "SteamiLight.h"
 #include "SteamiMCP23009E.h"
 #include "SteamiMagnetometer.h"
+#include "SteamiMicrophone.h"
 #include "SteamiPdmFilter.h"
 #include "SteamiPdmSai.h"
 #include "SteamiPressure.h"
