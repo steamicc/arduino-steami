@@ -617,6 +617,7 @@ handleDmaInterrupt	KEYWORD2
 #######################################
 
 STEAMI_JACDAC_NO_DMA_IRQ_HANDLER	LITERAL1
+STEAMI_JACDAC_NO_SYSTICK_CALLBACK	LITERAL1
 #######################################
 # Syntax Coloring Map for LIS2MDL
 #######################################
